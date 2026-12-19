@@ -44,5 +44,6 @@ window.SAVINGS = {
     // Logged as they happen from here:
     { date: "2026-11-21", amount: 26_000_000 },
     { date: "2026-12-08", amount: 20_000_000 },
+    { date: "2026-12-19", amount: 24_000_000 },
   ],
 };
